@@ -123,9 +123,9 @@
     },
     'fresh-stoc': {
       category: 'Project · Fresh Produce & Stock',
-      status: 'Demo Ready',
-      statusClass: 'status-demo',
-      title: 'Fresh Stoc',
+      status: 'Live Online',
+      statusClass: 'status-live',
+      title: 'FreshStock',
       role: 'Builder',
       year: '2025',
       domain: 'Fresh Retail & Supply',
@@ -139,7 +139,8 @@
         'Helps fresh produce shops cut waste, speed up sales, and keep shelves stocked with zero guesswork.',
       tags: ['Fresh Stock', 'Batch Tracking', 'Fast Sales'],
       links: [
-        { label: 'Ask About Fresh Stoc (WhatsApp) ↗', href: "https://wa.me/263784851863?text=Hi%20Tinashe,%20I'd%20like%20to%20see%20Fresh%20Stoc.", primary: true }
+        { label: 'Visit freshstock.co.zw ↗', href: 'https://freshstock.co.zw', primary: true },
+        { label: 'Ask About FreshStock (WhatsApp)', href: "https://wa.me/263784851863?text=Hi%20Tinashe,%20I'd%20like%20to%20chat%20about%20FreshStock.", primary: false }
       ]
     },
     'gadget-store': {
@@ -165,8 +166,8 @@
     },
     'prime-ledger': {
       category: 'Project · Bookkeeping & Finance',
-      status: 'Demo Ready',
-      statusClass: 'status-demo',
+      status: 'Live Online',
+      statusClass: 'status-live',
       title: 'Prime Ledger',
       role: 'Builder',
       year: '2025',
@@ -181,12 +182,13 @@
         'Gives owners instant clarity on cash flow and balances so financial decisions are based on real numbers.',
       tags: ['Bookkeeping', 'Cash Flow', 'Financial Reports'],
       links: [
-        { label: 'Ask About Prime Ledger (WhatsApp) ↗', href: "https://wa.me/263784851863?text=Hi%20Tinashe,%20I'd%20like%20to%20see%20Prime%20Ledger.", primary: true }
+        { label: 'Visit primeledger.co.zw ↗', href: 'https://primeledger.co.zw', primary: true },
+        { label: 'Ask About Prime Ledger (WhatsApp)', href: "https://wa.me/263784851863?text=Hi%20Tinashe,%20I'd%20like%20to%20chat%20about%20Prime%20Ledger.", primary: false }
       ]
     },
     'rodz-tutoring': {
       category: 'Project · Education Website',
-      status: 'Web Platform',
+      status: 'Live Online',
       statusClass: 'status-live',
       title: 'Rodz Tutoring',
       role: 'Builder',
@@ -202,7 +204,8 @@
         'Gives Rodz Tutoring a polished online home that turns curious visitors into enrolled students.',
       tags: ['Education Website', 'Lesson Inquiries', 'Mobile Friendly'],
       links: [
-        { label: 'Ask About Rodz Tutoring (WhatsApp) ↗', href: "https://wa.me/263784851863?text=Hi%20Tinashe,%20I'd%20like%20to%20chat%20about%20Rodz%20Tutoring.", primary: true }
+        { label: 'Visit rodztutoring.co.za ↗', href: 'https://rodztutoring.co.za', primary: true },
+        { label: 'Chat on WhatsApp', href: "https://wa.me/263784851863?text=Hi%20Tinashe,%20I'd%20like%20to%20chat%20about%20Rodz%20Tutoring.", primary: false }
       ]
     },
     'motor-spares': {
