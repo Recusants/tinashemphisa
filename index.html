@@ -1,472 +1,899 @@
-<!DOCTYPE HTML>
-<!--
-	Dimension by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Dimension by HTML5 UP</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tinashe Mphisa | Software Builder</title>
+  <meta name="description" content="Tinashe Mphisa builds desktop apps, mobile apps, ERPs, websites, web apps, chatbots, and business automation for real businesses." />
+  <meta property="og:title" content="Tinashe Mphisa | Software Builder" />
+  <meta property="og:description" content="I build apps, websites, ERPs, chatbots, and automation that actually make business life easier." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-tm.svg" />
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-				<!-- Header -->
-					<header id="header">
-						<div class="logo">
-							<span class="icon fa-gem"></span>
-						</div>
-						<div class="content">
-							<div class="inner">
-								<h1>avail</h1>
-								<p>Healthcare software systems.<br> powering the future of information management</p>
-							</div>
-						</div>
-						<nav>
-							<ul>
-								<li><a href="#intro">Intro</a></li>
-								<li><a href="#about">About</a></li>
-								<li><a href="#clarity_community">Clarity Community</a></li>
-								<li><a href="#services">Services</a></li>
-								<li><a href="#products">Products</a></li>
-								<li><a href="#more">More</a></li>
-								<li><a href="#contact">Contact</a></li>
-							</ul>
-						</nav>
-					</header>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
 
-				<!-- Main -->
-					<div id="main">
+  <!-- Minimal Personal Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Tinashe Mphisa Home">
+        <span class="brand-mark">T<span class="brand-dot">.</span><em>Mp</em></span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-name">Tinashe Mphisa</span>
+      </a>
 
-						<!-- Intro -->
-							<article id="intro">
-								<h2 class="major">Intro</h2>
-								<span class="image main"><img src="images/pic01.jpg" alt="" /></span>
-								<p><b>AVAIL TECHNOLOGIES </b> is a software development company that specializes health sector and pharmaceutical software solutions for businesses of all sizes. We have a team of experienced and talented software developers passionate about creating innovative and user-friendly software.</p>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#process" class="nav-link">Process</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#hobbies" class="nav-link">Hobbies</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
 
-								<p>We believe that software should be more than just a tool; it should be a partner that helps businesses grow and succeed. That's why we take the time to understand our clients' unique needs and develop solutions tailored to their specific requirements.</p>
+        <div class="header-actions">
+          <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle color theme">
+            <svg id="themeIconSun" class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg id="themeIconMoon" class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true" style="display: none;">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+            <span id="themeLabel">Light</span>
+          </button>
+          <button type="button" class="menu-btn" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation menu">
+            <svg id="menuIconOpen" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <line x1="4" y1="8" x2="20" y2="8"></line>
+              <line x1="4" y1="16" x2="20" y2="16"></line>
+            </svg>
+            <svg id="menuIconClose" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="display: none;">
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
 
-								<p>To ensure we deliver high quality, we specialize in a very narrow range of software systems, that including custom business software development (mainly in the health sector, which is for clinics and hospitals, pharmaceutical shops, medical suppliers and manufacturing) and website development.</p>
+    <!-- Clean Mobile Menu -->
+    <div class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="#work">Selected Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#contact">Say Hello</a></li>
+      </ul>
+    </div>
+  </header>
 
-								<h3>Why Choose Us?</h3>
-								There are many reasons why businesses choose Avail Technologies for their software development needs. Here are just a few:
-								<ul>
-									<li>We have a team of experienced and talented software developers who are passionate about their work,</li>
-									<li>We don't just grab whatever job comes our way, we are specialists; we either pass the job or do it extensively.</li>
-									<li>We are committed to providing our clients with the highest-quality software development services possible.</li>
-									<li>We believe in building strong relationships with our clients and working with them as partners to achieve their business goals.</li>
-								</ul>
+  <main>
+    <!-- Personal Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero-headline">
+          I build apps, websites &amp; automation that <em>actually make life easier.</em>
+        </h1>
 
-								<tt style="font-family: monospace">software that is always evolving, just like your business</tt></p>
-							</article>
+        <p class="hero-bio">
+          Hi, I’m <strong>Tinashe Mphisa</strong> (people call me <strong>Sir Turbo</strong>, pronounced <em>table</em>). I build desktop apps, mobile apps, ERPs, websites, web apps, chatbots, and business automation for real businesses. No confusing jargon, no cluttered menus, and no panicking during rush hour. Lately I’ve been building the Clarity apps at <a href="https://avail.co.zw" target="_blank" rel="noopener noreferrer">Avail Technologies</a> so owners and their teams can actually go home on time.
+        </p>
 
-						<!-- clarity community -->
-							<article id="clarity_community">
-								<h2 class="major">Clarity Community</h2>
-								<span class="image main"><img src="images/pic02.jpg" alt="" /></span>
-								<p><h4>Clarity Community</h4> is a set of software systems that communicate to make business and information transmission easy for clinics, pharmacies, medical suppliers, and manufacturers.</p>
-								<p><h4>Clinic Record Management System</h4>
+        <div class="hero-footer">
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">
+              <span>See what I’ve built</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 5v14M19 12l-7 7-7-7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+              <span>Say hello</span>
+            </a>
+          </div>
 
-								The Clarity Clinic Record Management System is a comprehensive solution for managing all aspects of patient care, from scheduling appointments to billing and insurance. It includes features such as:
-								<ul>
-									<li>Patient demographics and medical history tracking</li>
-									<li>Appointment scheduling and management</li>
-									<li>Electronic health records (EHRs)</li>
-									<li>Prescription management</li>
-									<li>Billing and insurance processing</li>
-								</ul>
-								The Clinic Record Management System helps clinics improve efficiency and productivity, reduce costs, and provide better patient care.</p>
+          <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/tinashe-mphisa-884546210/" target="_blank" rel="noopener noreferrer">
+              <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/Recusants" target="_blank" rel="noopener noreferrer">
+              <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://x.com/mphisa_tinashe" target="_blank" rel="noopener noreferrer">
+              <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <span>X</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-								<p><h4>Pharmacy Shop Record Management System</h4>
+    <!-- Selected Work -->
+    <section id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Selected Work</span>
+            <h2 class="section-title">Things I’ve <em>built</em></h2>
+          </div>
+          <p class="section-note">
+            Real apps used by real shops, clinics, and communities. Built to save hours, kill spreadsheets, and not freeze when a queue gets long. Tap any card for the story.
+          </p>
+        </div>
 
-								The Clarity Pharmacy Shop Record Management System is a complete solution for managing all aspects of a pharmacy business, from inventory management to prescription dispensing. It includes features such as:
-								<ul>
-									<li>Drug inventory tracking</li>
-									<li>Prescription management</li>
-									<li>Patient medication profiles</li>
-									<li>Insurance processing</li>
-									<li>Reporting and analytics</li>
-								</ul>
-								The Pharmacy Shop Record Management System helps pharmacies improve efficiency and accuracy, reduce costs, and increase profitability.</p>
+        <!-- Horizontally scrollable filter pills on mobile -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="apps" role="tab" aria-selected="false">Business Apps</button>
+          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Websites</button>
+        </div>
 
+        <!-- 4 Curated Showcase Cards (Whole Card Clickable) -->
+        <div class="case-grid reveal">
+          <!-- 01: Clarity Retail -->
+          <article class="case-card" data-category="apps" data-project="clarity-commerce" tabindex="0" role="button" aria-label="Read Clarity Retail story">
+            <div class="case-stage case-stage--photo">
+              <span class="stage-tag">Motor Spares &amp; Retail</span>
+              <span class="stage-year">2025</span>
+              <img
+                src="assets/images/work-pos.jpg?v=2"
+                alt="Motor spares specialist behind a modern counter using a touchscreen POS terminal with a smiling customer"
+                class="case-photo"
+                loading="lazy"
+              />
+            </div>
 
-								<p><h4>Medical Supplier Record Management System</h4>
+            <div class="case-head">
+              <h3 class="case-title">Clarity Retail (Motor Spares)</h3>
+            </div>
+            <p class="case-summary">
+              A fast till and parts system built for motor spares counters. Look up parts by car model in seconds, handle USD and ZiG in the same sale, and keep selling even when the WiFi drops.
+            </p>
+            <div class="case-footer">
+              <div class="tag-row">
+                <span class="tag">Car Part Lookup</span>
+                <span class="tag">Works Offline</span>
+              </div>
+              <span class="inspect-link">
+                Read the story <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </article>
 
-								The Clarity Medical Supplier Record Management System is a comprehensive solution for managing all aspects of a medical supply business, from inventory management to order fulfillment. It includes features such as:
-								<ul>
-									<li>Product inventory tracking</li>
-									<li>Order management and fulfillment</li>
-									<li>Customer relationship management (CRM)</li>
-									<li>Reporting and analytics</li>
-								</ul>
-								The Medical Supplier Record Management System helps medical suppliers improve efficiency and accuracy, reduce costs, and increase profitability.</p>
+          <!-- 02: Clarity Wholesale (Motor Spares) -->
+          <article class="case-card" data-category="apps" data-project="zimra-fiscal" tabindex="0" role="button" aria-label="Read Clarity Wholesale Motor Spares story">
+            <div class="case-stage case-stage--photo">
+              <span class="stage-tag">Wholesale Motor Spares</span>
+              <span class="stage-year">2025</span>
+              <img
+                src="assets/images/work-zimra.jpg?v=2"
+                alt="Wholesale operations manager reviewing motor spares stock on a tablet inside a bright distribution warehouse"
+                class="case-photo"
+                loading="lazy"
+              />
+            </div>
 
-								<p><h4>Medical Manufacturer Record Management System</h4>
+            <div class="case-head">
+              <h3 class="case-title">Clarity Wholesale (Motor Spares)</h3>
+            </div>
+            <p class="case-summary">
+              Built for bulk auto parts depots and distributors. Tracks warehouse stock, trade pricing for garages and resellers, supplier accounts, and daily profit reports without spreadsheet headaches.
+            </p>
+            <div class="case-footer">
+              <div class="tag-row">
+                <span class="tag">Bulk Parts Stock</span>
+                <span class="tag">Trade Pricing</span>
+              </div>
+              <span class="inspect-link">
+                Read the story <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </article>
 
-								The Clarity Medical Manufacturer Record Management System is a comprehensive solution for managing all aspects of a medical manufacturing business, from product development to quality control. It includes features such as:
-								<ul>
-									<li>Product lifecycle management (PLM)</li>
-									<li>Quality control management</li>
-									<li>Manufacturing resource planning (MRP)</li>
-									<li>Reporting and analytics</li>
-								</ul>
+          <!-- 03: Clarity Care -->
+          <article class="case-card" data-category="apps" data-project="clarity-clinics" tabindex="0" role="button" aria-label="Read Clarity Clinics and Pharmacies story">
+            <div class="case-stage case-stage--photo">
+              <span class="stage-tag">Clinics &amp; Pharmacies</span>
+              <span class="stage-year">2024</span>
+              <img
+                src="assets/images/work-clinic.jpg?v=2"
+                alt="Friendly pharmacist behind a modern pharmacy counter handing over a prescription while checking a desktop monitor"
+                class="case-photo"
+                loading="lazy"
+              />
+            </div>
 
-								The Medical Manufacturer Record Management System helps medical manufacturers improve efficiency and quality, reduce costs, and increase profitability.</p>
+            <div class="case-head">
+              <h3 class="case-title">Clarity Clinics &amp; Pharmacies</h3>
+            </div>
+            <p class="case-summary">
+              Calm, uncluttered software for doctors and pharmacists. Tracks patient files, prescriptions, and warns you before stock expires, without needing a PhD to click around.
+            </p>
+            <div class="case-footer">
+              <div class="tag-row">
+                <span class="tag">Patient Files</span>
+                <span class="tag">Expiry Alerts</span>
+              </div>
+              <span class="inspect-link">
+                Read the story <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </article>
 
-								<p><h4>Benefits of Clarity Community</h4>
+          <!-- 04: Rodz Tutoring -->
+          <article class="case-card" data-category="web" data-project="rodz-tutoring" tabindex="0" role="button" aria-label="Read Rodz Tutoring story">
+            <div class="case-stage case-stage--photo">
+              <span class="stage-tag">Education Website</span>
+              <span class="stage-year">2025</span>
+              <img
+                src="assets/images/work-web.jpg?v=3"
+                alt="Two people smiling together while viewing a modern website on a laptop in a sunlit workspace"
+                class="case-photo"
+                loading="lazy"
+              />
+            </div>
 
-								<h5>Clarity Community offers a number of benefits to its members, including:</h5>
+            <div class="case-head">
+              <h3 class="case-title">Rodz Tutoring</h3>
+            </div>
+            <p class="case-summary">
+              A welcoming, mobile friendly platform for students and parents to explore tutoring programs, see subjects clearly, and book lessons without endless back and forth.
+            </p>
+            <div class="case-footer">
+              <div class="tag-row">
+                <span class="tag">Education Website</span>
+                <span class="tag">Lesson Booking</span>
+              </div>
+              <span class="inspect-link">
+                Read the story <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </article>
+        </div>
 
-								Improved efficiency and productivity: Clarity Community systems help members to streamline their workflows and automate tasks, which can lead to significant time and cost savings.
-								Reduced errors: Clarity Community systems help to reduce human error by automating tasks and providing real-time data validation.
-								Improved communication and collaboration: Clarity Community systems facilitate communication and collaboration between members, which can lead to better outcomes for patients and businesses.
-								Increased profitability: Clarity Community systems can help members to improve their efficiency, accuracy, and quality, which can lead to increased profitability.
-								How Clarity Community Contributes to the Healthcare Industry
+        <!-- Compact Personal Archive -->
+        <div class="archive-header reveal">
+          <span class="eyebrow">More from the archive</span>
+          <span class="eyebrow" id="projectCount">8 projects</span>
+        </div>
 
-								Clarity Community contributes to the healthcare industry by providing its members with the tools and resources they need to improve their efficiency, productivity, and quality. This can lead to better patient care, lower costs, and a more sustainable healthcare system.
+        <div class="project-index reveal" id="projectIndex">
+          <article class="project-row" data-category="apps" data-project="farm-flex" tabindex="0" role="button">
+            <span class="row-num">05</span>
+            <div>
+              <h4 class="row-title">Farm Flex</h4>
+              <span class="row-cat">Farm Management</span>
+            </div>
+            <p class="row-summary">Keeps farm operations, inputs, harvests, and daily field records organized in one place instead of scattered notebooks.</p>
+            <div class="row-actions">
+              <span class="row-btn">Story →</span>
+            </div>
+          </article>
 
-								Here are some specific examples of how Clarity Community systems can contribute to the healthcare industry:
+          <article class="project-row" data-category="apps" data-project="fresh-stoc" tabindex="0" role="button">
+            <span class="row-num">06</span>
+            <div>
+              <h4 class="row-title">Fresh Stoc</h4>
+              <span class="row-cat">Fresh Produce &amp; Stock</span>
+            </div>
+            <p class="row-summary">Fast stock and sales tracking built for fresh produce and perishables so nothing spoils quietly in the back room.</p>
+            <div class="row-actions">
+              <span class="row-btn">Story →</span>
+            </div>
+          </article>
 
-								Clinics can use the Clarity Clinic Record Management System to improve patient care by providing clinicians with easy access to patient medical records and prescription information.
-								Pharmacies can use the Clarity Pharmacy Shop Record Management System to improve medication safety by reducing the risk of errors in prescription dispensing.
-								Medical suppliers can use the Clarity Medical Supplier Record Management System to improve inventory management and order fulfillment, which can lead to better customer service and reduced costs.
-								Medical manufacturers can use the Clarity Medical Manufacturer Record Management System to improve product quality and reduce costs by automating quality control tasks and streamlining manufacturing processes.
-								Overall, Clarity Community is a valuable resource for the healthcare industry. It provides its members with the tools and resources they need to improve their efficiency, productivity, and quality, which can lead to better patient care, lower costs, and a more sustainable healthcare system.</p>
-							</article>
+          <article class="project-row" data-category="apps" data-project="gadget-store" tabindex="0" role="button">
+            <span class="row-num">07</span>
+            <div>
+              <h4 class="row-title">Gadget Store System</h4>
+              <span class="row-cat">Electronics Retail</span>
+            </div>
+            <p class="row-summary">Built for phone and electronics shops to track serial numbers, IMEIs, warranties, repairs, and counter sales without mix ups.</p>
+            <div class="row-actions">
+              <span class="row-btn">Story →</span>
+            </div>
+          </article>
 
-						<!-- About -->
-							<article id="about">
-								<h2 class="major">About</h2>
-								<span class="image main"><img src="images/pic01.jpg" alt="" /></span>
-								<p><h4>Avail Technologies:</h4> Your trusted partner for healthcare software development. We are a software development company that specializes in creating innovative and user-friendly software solutions for the healthcare sector and pharmaceutical industry. We have been since 2023, and we have a proven track record of helping our clients achieve their business goals exceptionally.</p>
+          <article class="project-row" data-category="apps" data-project="prime-ledger" tabindex="0" role="button">
+            <span class="row-num">08</span>
+            <div>
+              <h4 class="row-title">Prime Ledger</h4>
+              <span class="row-cat">Accounts &amp; Bookkeeping</span>
+            </div>
+            <p class="row-summary">Clean bookkeeping and financial tracking that shows cash flow, expenses, and balances clearly without spreadsheet headaches.</p>
+            <div class="row-actions">
+              <span class="row-btn">Story →</span>
+            </div>
+          </article>
 
-								<p><h4>Our mission</h4> is to provide our clients with the best possible software development services and solutions. We are committed to quality, innovation, and customer satisfaction. We believe that software should be more than just a tool; it should be a partner that helps businesses grow and succeed.</p>
+          <article class="project-row" data-category="apps" data-project="middig" tabindex="0" role="button">
+            <span class="row-num">09</span>
+            <div>
+              <h4 class="row-title">MidDig Diabetes Tracker</h4>
+              <span class="row-cat">Patient Care</span>
+            </div>
+            <p class="row-summary">Helps diabetes patients and their doctors track blood sugar trends and care plans in one calm place.</p>
+            <div class="row-actions">
+              <span class="row-btn">Story →</span>
+            </div>
+          </article>
 
-								<p>That's why we take the time to understand our clients' unique needs and develop solutions that are tailored to their specific requirements. We work closely with our clients throughout the development process to ensure that their needs are met and that they are satisfied with the final product.</p>
+          <article class="project-row" data-category="apps" data-project="livestock-api" tabindex="0" role="button">
+            <span class="row-num">10</span>
+            <div>
+              <h4 class="row-title">Livestock Health Helper</h4>
+              <span class="row-cat">Farming &amp; Vets</span>
+            </div>
+            <p class="row-summary">Helps farmers spot livestock symptoms early, find treatments, and connect with local vets faster.</p>
+            <div class="row-actions">
+              <span class="row-btn">Story →</span>
+            </div>
+          </article>
 
-								<p>We have a team of experienced and talented software developers who are passionate about their work. Our developers have a deep understanding of the healthcare sector and pharmaceutical industry, and they are skilled in using the latest technologies to develop innovative and user-friendly software solutions.</p>
-								
-								<p><h4>We  offer a variety of software solutions for the healthcare sector and pharmaceutical industry, including:</h4>
-									<ul>
-										<li>Hospital management software</li>
-										<li>Clinic management software</li>
-										<li>Pharmaceutical shop management software</li>
-										<li>Medical supplier management software</li>
-										<li>Manufacturing management software</li>
-									</ul>
-								</p>
-								<p><h4>We also offer a wide range of software development services, including:</h4>
-									<ul>
-										<li>Custom business software development</li>
-										<li>Website development</li>
-										<li>Mobile app development</li>
-										<li>System integration</li>
-										<li>Data migration</li>
-										<li>Software maintenance and support</li>
-									</ul>
-								We are proud to be a trusted partner for healthcare businesses of all sizes. We are committed to helping our clients achieve their business goals with our software solutions.<br>
+          <article class="project-row" data-category="web" data-project="social-league" tabindex="0" role="button">
+            <span class="row-num">11</span>
+            <div>
+              <h4 class="row-title">Marondera Social League</h4>
+              <span class="row-cat">Local Football</span>
+            </div>
+            <p class="row-summary">Live league tables and match scores on your phone, officially ending WhatsApp group arguments over who’s top of the log.</p>
+            <div class="row-actions">
+              <a href="https://maronderasocialclub.infinityfreeapp.com/?i=1" target="_blank" rel="noopener noreferrer" class="row-btn">Visit ↗</a>
+              <span class="row-btn">Story →</span>
+            </div>
+          </article>
 
-								If you are looking for a software development company that can help you power your healthcare business with software that is always evolving, contact Avail Technologies today.</p>
-							</article>
+          <article class="project-row" data-category="apps" data-project="open-source" tabindex="0" role="button">
+            <span class="row-num">12</span>
+            <div>
+              <h4 class="row-title">College Tool Tracker &amp; Side Builds</h4>
+              <span class="row-cat">Schools &amp; Open Code</span>
+            </div>
+            <p class="row-summary">Barcode tool check out system that saved college staff 20+ hours a week (and stopped spanners from magically disappearing).</p>
+            <div class="row-actions">
+              <a href="https://github.com/Recusants" target="_blank" rel="noopener noreferrer" class="row-btn">GitHub ↗</a>
+              <span class="row-btn">Story →</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-						<!-- Contact -->
-							<article id="contact">
-								<h2 class="major">Contact</h2>
-								<form method="post" action="#">
-									<div class="fields">
-										<div class="field half">
-											<label for="name">Name</label>
-											<input type="text" name="name" id="name" />
-										</div>
-										<div class="field half">
-											<label for="email">Email</label>
-											<input type="text" name="email" id="email" />
-										</div>
-										<div class="field">
-											<label for="message">Message</label>
-											<textarea name="message" id="message" rows="4"></textarea>
-										</div>
-									</div>
-									<ul class="actions">
-										<li><input type="submit" value="Send Message" class="primary" /></li>
-										<li><input type="reset" value="Reset" /></li>
-									</ul>
-								</form>
-								<ul class="icons">
-									<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-									<li><a href="#" class="icon brands fa-linkedin"><span class="label">linkedin</span></a></li>
-									<li><a href="#" class="icon brands fa-whatsapp"><span class="label">WhatsApp</span></a></li>
-									<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-									<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-								</ul>
-							</article>
+    <!-- Standalone Services Section -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Services</span>
+            <h2 class="section-title">What I <em>develop</em></h2>
+          </div>
+          <p class="section-note">
+            From everyday websites to full company systems. Everything is built to be fast, reliable, and easy for your team to actually use.
+          </p>
+        </div>
 
-						<!-- Elements -->
-							<article id="elements">
-								<h2 class="major">Elements</h2>
+        <div class="services-grid reveal">
+          <article class="service-card">
+            <span class="process-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </span>
+            <h3>Desktop Apps</h3>
+            <p>Fast, dependable software for Windows and office computers that keeps working even when the internet drops.</p>
+          </article>
 
-								<section>
-									<h3 class="major">Text</h3>
-									<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this is <em>emphasized</em>.
-									This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
-									This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>. Finally, <a href="#">this is a link</a>.</p>
-									<hr />
-									<h2>Heading Level 2</h2>
-									<h3>Heading Level 3</h3>
-									<h4>Heading Level 4</h4>
-									<h5>Heading Level 5</h5>
-									<h6>Heading Level 6</h6>
-									<hr />
-									<h4>Blockquote</h4>
-									<blockquote>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis in faucibus lorem ipsum dolor sit amet nullam adipiscing eu felis.</blockquote>
-									<h4>Preformatted</h4>
-									<pre><code>i = 0;
+          <article class="service-card">
+            <span class="process-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <rect x="5" y="2" width="14" height="20" rx="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+            </span>
+            <h3>Mobile Apps</h3>
+            <p>Clean, responsive mobile apps for your customers or staff on the move. Zero clunky screens or endless loading.</p>
+          </article>
 
-while (!deck.isInOrder()) {
-    print 'Iteration ' + i;
-    deck.shuffle();
-    i++;
-}
+          <article class="service-card">
+            <span class="process-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+            </span>
+            <h3>ERPs &amp; Shop Systems</h3>
+            <p>Full company ERPs, shop tills, stock control, accounting, and automatic ZIMRA tax receipts all under one roof.</p>
+          </article>
 
-print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
-								</section>
+          <article class="service-card">
+            <span class="process-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </span>
+            <h3>Websites</h3>
+            <p>Modern, mobile friendly business websites that load quickly on any connection and turn visitors into paying clients.</p>
+          </article>
 
-								<section>
-									<h3 class="major">Lists</h3>
+          <article class="service-card">
+            <span class="process-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </span>
+            <h3>Web Based Apps</h3>
+            <p>Custom portals, booking systems, clinic desks, and online directories that run smoothly in any browser on any device.</p>
+          </article>
 
-									<h4>Unordered</h4>
-									<ul>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Sagittis adipiscing.</li>
-										<li>Felis enim feugiat.</li>
-									</ul>
+          <article class="service-card">
+            <span class="process-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M12 8V4H8"></path>
+                <rect x="4" y="8" width="16" height="12" rx="2"></rect>
+                <path d="M2 14h2M20 14h2M15 13v2M9 13v2"></path>
+              </svg>
+            </span>
+            <h3>Chatbots &amp; Automation</h3>
+            <p>24/7 WhatsApp and web chatbots, live business dashboards, and automated workflows that kill repetitive busywork.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-									<h4>Alternate</h4>
-									<ul class="alt">
-										<li>Dolor pulvinar etiam.</li>
-										<li>Sagittis adipiscing.</li>
-										<li>Felis enim feugiat.</li>
-									</ul>
+    <!-- Personal About -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">About Me</span>
+            <h2 class="section-title">Normal human, <em>suspiciously good</em> with code</h2>
+          </div>
+        </div>
 
-									<h4>Ordered</h4>
-									<ol>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Etiam vel felis viverra.</li>
-										<li>Felis enim feugiat.</li>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Etiam vel felis lorem.</li>
-										<li>Felis enim et feugiat.</li>
-									</ol>
-									<h4>Icons</h4>
-									<ul class="icons">
-										<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-										<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-										<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-									</ul>
+        <div class="about-grid reveal">
+          <div class="about-story">
+            <blockquote class="about-quote">
+              “Software shouldn’t feel like doing taxes, even when it’s <em>literally</em> doing your taxes.”
+            </blockquote>
+            <p>
+              I started out fixing college networks and computers, where I learned one universal truth: most business software is slow, ugly, and makes people want to throw their monitor out the window.
+            </p>
+            <p>
+              So I started building the opposite. In 2023 I founded <strong>Avail Technologies</strong> to give shops, clinics, and everyday businesses fast, good looking software that replaces messy spreadsheets and just works without needing a 200 page manual.
+            </p>
 
-									<h4>Actions</h4>
-									<ul class="actions">
-										<li><a href="#" class="button primary">Default</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-									<ul class="actions stacked">
-										<li><a href="#" class="button primary">Default</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-								</section>
+            <div class="craft-notes">
+              <div class="craft-note">
+                <h4>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="2" y="3" width="20" height="8" rx="2"></rect>
+                    <rect x="2" y="13" width="20" height="8" rx="2"></rect>
+                    <line x1="6" y1="7" x2="6.01" y2="7"></line>
+                    <line x1="6" y1="17" x2="6.01" y2="17"></line>
+                  </svg>
+                  What I Build
+                </h4>
+                <p>Desktop &amp; mobile apps, ERPs, websites, web apps, chatbots, and business automation that kills 47 messy spreadsheets.</p>
+              </div>
+              <div class="craft-note">
+                <h4>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                    <polyline points="2 17 12 22 22 17"></polyline>
+                    <polyline points="2 12 12 17 22 12"></polyline>
+                  </svg>
+                  How I Work
+                </h4>
+                <p>Plain English, zero tech ego, fast turnaround, and screens your team can figure out in five minutes flat.</p>
+              </div>
+            </div>
+          </div>
 
-								<section>
-									<h3 class="major">Table</h3>
-									<h4>Default</h4>
-									<div class="table-wrapper">
-										<table>
-											<thead>
-												<tr>
-													<th>Name</th>
-													<th>Description</th>
-													<th>Price</th>
-												</tr>
-											</thead>
-											<tbody>
-												<tr>
-													<td>Item One</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Two</td>
-													<td>Vis ac commodo adipiscing arcu aliquet.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Three</td>
-													<td> Morbi faucibus arcu accumsan lorem.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Four</td>
-													<td>Vitae integer tempus condimentum.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Five</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-											</tbody>
-											<tfoot>
-												<tr>
-													<td colspan="2"></td>
-													<td>100.00</td>
-												</tr>
-											</tfoot>
-										</table>
-									</div>
+          <div class="exp-column">
+            <div>
+              <span class="eyebrow eyebrow-icon" style="margin-bottom: 0.75rem;">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                Why Clients Stick Around
+              </span>
+              <div class="exp-list">
+                <div class="exp-item">
+                  <div class="exp-top">
+                    <span class="exp-role">Zero Tech Jargon</span>
+                    <span class="exp-date">Plain English</span>
+                  </div>
+                  <p class="exp-note">You tell me what is slowing your team down, and I translate that into working software without drowning you in buzzwords.</p>
+                </div>
 
-									<h4>Alternate</h4>
-									<div class="table-wrapper">
-										<table class="alt">
-											<thead>
-												<tr>
-													<th>Name</th>
-													<th>Description</th>
-													<th>Price</th>
-												</tr>
-											</thead>
-											<tbody>
-												<tr>
-													<td>Item One</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Two</td>
-													<td>Vis ac commodo adipiscing arcu aliquet.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Three</td>
-													<td> Morbi faucibus arcu accumsan lorem.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Four</td>
-													<td>Vitae integer tempus condimentum.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Five</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-											</tbody>
-											<tfoot>
-												<tr>
-													<td colspan="2"></td>
-													<td>100.00</td>
-												</tr>
-											</tfoot>
-										</table>
-									</div>
-								</section>
+                <div class="exp-item">
+                  <div class="exp-top">
+                    <span class="exp-role">Built for Real Conditions</span>
+                    <span class="exp-date">Reliable</span>
+                  </div>
+                  <p class="exp-note">Tested in busy shops, clinics, and patchy connections so your business does not grind to a halt on a Friday afternoon.</p>
+                </div>
 
-								<section>
-									<h3 class="major">Buttons</h3>
-									<ul class="actions">
-										<li><a href="#" class="button primary">Primary</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-									<ul class="actions">
-										<li><a href="#" class="button">Default</a></li>
-										<li><a href="#" class="button small">Small</a></li>
-									</ul>
-									<ul class="actions">
-										<li><a href="#" class="button primary icon solid fa-download">Icon</a></li>
-										<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-									</ul>
-									<ul class="actions">
-										<li><span class="button primary disabled">Disabled</span></li>
-										<li><span class="button disabled">Disabled</span></li>
-									</ul>
-								</section>
+                <div class="exp-item">
+                  <div class="exp-top">
+                    <span class="exp-role">I Don’t Disappear After Launch</span>
+                    <span class="exp-date">Real Support</span>
+                  </div>
+                  <p class="exp-note">I walk your staff through the app in five minutes and stay one WhatsApp message away whenever you want to grow or tweak it.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-								<section>
-									<h3 class="major">Form</h3>
-									<form method="post" action="#">
-										<div class="fields">
-											<div class="field half">
-												<label for="demo-name">Name</label>
-												<input type="text" name="demo-name" id="demo-name" value="" placeholder="Jane Doe" />
-											</div>
-											<div class="field half">
-												<label for="demo-email">Email</label>
-												<input type="email" name="demo-email" id="demo-email" value="" placeholder="jane@untitled.tld" />
-											</div>
-											<div class="field">
-												<label for="demo-category">Category</label>
-												<select name="demo-category" id="demo-category">
-													<option value="">-</option>
-													<option value="1">Manufacturing</option>
-													<option value="1">Shipping</option>
-													<option value="1">Administration</option>
-													<option value="1">Human Resources</option>
-												</select>
-											</div>
-											<div class="field half">
-												<input type="radio" id="demo-priority-low" name="demo-priority" checked>
-												<label for="demo-priority-low">Low</label>
-											</div>
-											<div class="field half">
-												<input type="radio" id="demo-priority-high" name="demo-priority">
-												<label for="demo-priority-high">High</label>
-											</div>
-											<div class="field half">
-												<input type="checkbox" id="demo-copy" name="demo-copy">
-												<label for="demo-copy">Email me a copy</label>
-											</div>
-											<div class="field half">
-												<input type="checkbox" id="demo-human" name="demo-human" checked>
-												<label for="demo-human">Not a robot</label>
-											</div>
-											<div class="field">
-												<label for="demo-message">Message</label>
-												<textarea name="demo-message" id="demo-message" placeholder="Enter your message" rows="6"></textarea>
-											</div>
-										</div>
-										<ul class="actions">
-											<li><input type="submit" value="Send Message" class="primary" /></li>
-											<li><input type="reset" value="Reset" /></li>
-										</ul>
-									</form>
-								</section>
+    <!-- Standalone Process Section -->
+    <section id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">How It Works</span>
+            <h2 class="section-title">From idea to <em>launch</em></h2>
+          </div>
+          <p class="section-note">
+            Simple, clear, and zero surprises. Here is exactly how we take your project from a quick chat to finished software.
+          </p>
+        </div>
 
-							</article>
+        <div class="process-stepper reveal">
+          <div class="process-rail" aria-hidden="true">
+            <div class="process-rail-fill"></div>
+          </div>
 
-					</div>
+          <div class="process-grid">
+            <article class="process-step-col">
+              <div class="process-node" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+                <span class="process-node-badge">01</span>
+              </div>
+              <div class="process-card">
+                <h3>Discuss the Problem &amp; Goal</h3>
+                <p>We start with an honest chat about what is slowing your business down and what you actually want to achieve. No jargon, just plain English.</p>
+              </div>
+            </article>
 
-				<!-- Footer -->
-					<footer id="footer">
-						<p class="copyright">&copy; Untitled. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-					</footer>
+            <article class="process-step-col">
+              <div class="process-node" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"></path>
+                </svg>
+                <span class="process-node-badge">02</span>
+              </div>
+              <div class="process-card">
+                <h3>Best Options &amp; Recommendations</h3>
+                <p>I walk you through the best ways to solve it, weigh the pros and cons, and recommend the smartest path for your budget.</p>
+              </div>
+            </article>
 
-			</div>
+            <article class="process-step-col">
+              <div class="process-node" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span class="process-node-badge">03</span>
+              </div>
+              <div class="process-card">
+                <h3>Timelines &amp; Payments</h3>
+                <p>We lock in realistic delivery dates, clear milestones, and a straightforward payment schedule with zero surprise bills.</p>
+              </div>
+            </article>
 
-		<!-- BG -->
-			<div id="bg"></div>
+            <article class="process-step-col process-step-col--final">
+              <div class="process-node" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span class="process-node-badge">04</span>
+              </div>
+              <div class="process-card">
+                <h3>Build &amp; Evaluate Until Delivery</h3>
+                <p>I build in stages and review real progress with you along the way, refining every detail together until it is live and running smoothly.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+    <!-- Hobbies / Off the Clock Scroll-Driven Deck -->
+    <section id="hobbies" class="hobbies-section">
+      <div class="hobbies-track" id="hobbiesTrack">
+        <div class="hobbies-sticky">
+          <div class="container">
+            <div class="hobbies-layout">
+              <div class="hobbies-intro">
+                <span class="eyebrow">Off the Clock</span>
+                <h2 class="section-title">When I’m not <em>shipping code</em></h2>
+                <p class="section-note">
+                  Growing things, sketching ideas, learning from rabbit-hole documentaries, and occasionally testing physics in the backyard.
+                </p>
 
-	</body>
+                <div class="deck-controls">
+                  <span class="deck-counter" id="deckCounter">01 / 04</span>
+                  <div class="deck-dots" id="deckDots" role="tablist" aria-label="Hobby cards">
+                    <button type="button" class="deck-dot active" data-card="0" aria-label="Card 1: Gardening"></button>
+                    <button type="button" class="deck-dot" data-card="1" aria-label="Card 2: Drawing"></button>
+                    <button type="button" class="deck-dot" data-card="2" aria-label="Card 3: Podcasts and Documentaries"></button>
+                    <button type="button" class="deck-dot" data-card="3" aria-label="Card 4: Science Experiments"></button>
+                  </div>
+                </div>
+
+                <span class="deck-hint">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"></path></svg>
+                  <span>Scroll to swipe cards</span>
+                </span>
+              </div>
+
+              <div class="hobby-deck" id="hobbyDeck">
+                <!-- Card 1: Gardening -->
+                <article class="hobby-card" data-deck-index="0">
+                  <div class="hobby-media">
+                    <img src="assets/images/hobby-gardening.svg" alt="Minimalist botanical illustration of terracotta planter and sunlit leaves" loading="lazy" />
+                    <span class="hobby-num">01 / 04</span>
+                  </div>
+                  <div class="hobby-content">
+                    <div class="hobby-title-row">
+                      <span class="hobby-icon" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                          <path d="M7 20h10"></path>
+                          <path d="M10 20c5.5-2.5.8-6.4 3-10"></path>
+                          <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path>
+                          <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path>
+                        </svg>
+                      </span>
+                      <h3>Gardening</h3>
+                    </div>
+                    <p>Getting away from screens, getting my hands in the soil, and watching slow, patient biological systems grow.</p>
+                  </div>
+                </article>
+
+                <!-- Card 2: Drawing -->
+                <article class="hobby-card" data-deck-index="1">
+                  <div class="hobby-media">
+                    <img src="assets/images/hobby-drawing.svg" alt="Minimalist sketchbook, golden ratio geometry, and drafting pencil illustration" loading="lazy" />
+                    <span class="hobby-num">02 / 04</span>
+                  </div>
+                  <div class="hobby-content">
+                    <div class="hobby-title-row">
+                      <span class="hobby-icon" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                          <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                          <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                          <path d="M2 2l7.586 7.586"></path>
+                          <circle cx="11" cy="11" r="2"></circle>
+                        </svg>
+                      </span>
+                      <h3>Drawing</h3>
+                    </div>
+                    <p>Sketching on paper sharpens my eye for composition, proportion, light, and clean visual storytelling.</p>
+                  </div>
+                </article>
+
+                <!-- Card 3: Podcasts & Documentaries -->
+                <article class="hobby-card" data-deck-index="2">
+                  <div class="hobby-media">
+                    <img src="assets/images/hobby-podcasts.svg" alt="Minimalist studio acoustic waveform and documentary timecode illustration" loading="lazy" />
+                    <span class="hobby-num">03 / 04</span>
+                  </div>
+                  <div class="hobby-content">
+                    <div class="hobby-title-row">
+                      <span class="hobby-icon" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                          <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                          <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+                        </svg>
+                      </span>
+                      <h3>Podcasts &amp; Documentaries</h3>
+                    </div>
+                    <p>Long-form deep dives into engineering history, science, founders, and how complex parts of the world actually work.</p>
+                  </div>
+                </article>
+
+                <!-- Card 4: Science Experiments -->
+                <article class="hobby-card" data-deck-index="3">
+                  <div class="hobby-media">
+                    <img src="assets/images/hobby-science.svg" alt="Backyard engineering blueprint with glowing reaction flask and trajectory arcs" loading="lazy" />
+                    <span class="hobby-num">04 / 04</span>
+                  </div>
+                  <div class="hobby-content">
+                    <div class="hobby-title-row">
+                      <span class="hobby-icon hobby-icon--spark" aria-hidden="true">
+                        <svg class="icon" viewBox="0 0 24 24">
+                          <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path>
+                        </svg>
+                      </span>
+                      <h3>Science Experiments</h3>
+                    </div>
+                    <p>Backyard engineering, chaotic curiosity, and occasionally blowing stuff up (safely, mostly).</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal Contact -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="eyebrow">Say Hello</span>
+          <h2 class="contact-headline">Got an idea? Let’s <em>build it.</em></h2>
+          <p class="contact-sub">
+            Need a desktop or mobile app, ERP, website, chatbot, or business automation? Let’s talk.
+          </p>
+
+          <!-- Witty Email Warning Pill -->
+          <div class="email-warning">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>Please don’t email me. I have <strong>181,103</strong> unopened emails.</span>
+          </div>
+
+          <!-- Primary Direct Action Tiles -->
+          <div class="contact-tiles">
+            <a href="https://wa.me/263784851863?text=Hi%20Tinashe,%20I%20saw%20your%20portfolio%20and%20have%20a%20project%20in%20mind." target="_blank" rel="noopener noreferrer" class="contact-tile contact-tile--primary">
+              <span class="tile-icon" aria-hidden="true">
+                <svg class="icon-fill" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m5.81 13.97c-.25.7-1.44 1.33-1.99 1.41-.51.08-1.17.11-1.88-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.32-5.1-4.52-.15-.2-1.22-1.62-1.22-3.09s.77-2.19 1.05-2.49c.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.52.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.66 2.06 1.14 1.02 2.1 1.33 2.4 1.48.3.15.47.13.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.72-.17 1.42Z"/></svg>
+              </span>
+              <div class="tile-text">
+                <strong>Message on WhatsApp</strong>
+                <span>+263 78 485 1863 · Fastest reply</span>
+              </div>
+              <span class="tile-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <div class="contact-tile">
+              <a href="tel:+263784851863" class="tile-link">
+                <span class="tile-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <div class="tile-text">
+                  <strong>Call Directly</strong>
+                  <span>+263 78 485 1863</span>
+                </div>
+              </a>
+              <button type="button" class="copy-btn" data-copy="+263784851863" aria-label="Copy phone number">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                <span>Copy</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Clean Bottom Bar: Socials + Quiet Struck-Through Email -->
+          <div class="contact-bottom">
+            <div class="social-row" aria-label="Social links">
+              <a href="https://www.linkedin.com/in/tinashe-mphisa-884546210/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://x.com/mphisa_tinashe" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                <span>X</span>
+              </a>
+              <a href="https://github.com/Recusants" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://avail.co.zw" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                <span>avail.co.zw</span>
+              </a>
+            </div>
+
+            <div class="email-footnote">
+              <span>If you really insist on email:</span>
+              <a href="mailto:tinashemphisa45@gmail.com">tinashemphisa45@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Personal Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Designed &amp; built by Tinashe Mphisa (Sir Turbo) · © <span id="year"></span></span>
+      <a href="#top" class="footer-top">
+        <span>Back to top</span>
+        <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Case Study Slide-Over Reader -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="drawer" id="projectDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="eyebrow" id="drawerCategory">Story</span>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Close story">Close ✕</button>
+    </div>
+    <div class="drawer-body">
+      <div>
+        <span class="status-pill" id="drawerStatus"></span>
+      </div>
+      <h2 class="drawer-title" id="drawerTitle"></h2>
+
+      <div class="drawer-meta-grid">
+        <div class="drawer-meta-item">
+          <small>My Role</small>
+          <span id="drawerRole"></span>
+        </div>
+        <div class="drawer-meta-item">
+          <small>Year</small>
+          <span id="drawerYear"></span>
+        </div>
+        <div class="drawer-meta-item">
+          <small>Focus</small>
+          <span id="drawerDomain"></span>
+        </div>
+      </div>
+
+      <div class="drawer-section">
+        <h4>What Was Broken</h4>
+        <p id="drawerChallenge"></p>
+      </div>
+
+      <div class="drawer-section">
+        <h4>How I Fixed It</h4>
+        <ul class="drawer-highlights" id="drawerHighlights"></ul>
+      </div>
+
+      <div class="drawer-section">
+        <h4>The Result</h4>
+        <p id="drawerImpact"></p>
+      </div>
+
+      <div class="drawer-section">
+        <h4>What It Does</h4>
+        <div class="tag-row" id="drawerTags"></div>
+      </div>
+
+      <div class="drawer-cta" id="drawerCta"></div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
 </html>

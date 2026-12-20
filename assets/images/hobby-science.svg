@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A0E0A"/>
+      <stop offset="55%" stop-color="#29150C"/>
+      <stop offset="100%" stop-color="#191015"/>
+    </linearGradient>
+    <radialGradient id="blast" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.5"/>
+      <stop offset="45%" stop-color="#F97316" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#blast)"/>
+  <!-- Engineering blueprint rings -->
+  <g stroke="#FCD34D" stroke-opacity="0.16" stroke-width="1.2">
+    <circle cx="400" cy="235" r="165" stroke-dasharray="6 6"/>
+    <circle cx="400" cy="235" r="112"/>
+    <circle cx="400" cy="235" r="64" stroke-dasharray="3 5"/>
+    <line x1="170" y1="235" x2="630" y2="235"/>
+    <line x1="400" y1="45" x2="400" y2="425"/>
+  </g>
+  <!-- Trajectory & spark rays -->
+  <path d="M235 340 Q400 65 565 340" stroke="#FB923C" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+  <g stroke="#FDE68A" stroke-width="2.5" stroke-linecap="round">
+    <line x1="400" y1="235" x2="468" y2="152"/>
+    <line x1="400" y1="235" x2="320" y2="165"/>
+    <line x1="400" y1="235" x2="498" y2="255"/>
+    <line x1="400" y1="235" x2="312" y2="295"/>
+    <line x1="400" y1="235" x2="432" y2="330"/>
+  </g>
+  <!-- Glowing reaction core / Erlenmeyer silhouette -->
+  <path d="M376 165 H424 L416 218 L458 296 C462 304 456 314 447 314 H353 C344 314 338 304 342 296 L384 218 Z" fill="#F97316" fill-opacity="0.22" stroke="#FCD34D" stroke-width="2.2"/>
+  <circle cx="400" cy="235" r="18" fill="#FEF08A"/>
+  <circle cx="474" cy="146" r="4" fill="#FDE68A"/>
+  <circle cx="315" cy="160" r="3.5" fill="#FB923C"/>
+  <circle cx="505" cy="256" r="4" fill="#FBBF24"/>
+  <text x="42" y="458" fill="#FCD34D" fill-opacity="0.65" font-family="monospace" font-size="13" letter-spacing="2.5">BACKYARD ENGINEERING · SAFETY GOGGLES ON</text>
+</svg>

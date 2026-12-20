@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="30" fill="#0B101B"/>
+  <rect x="2" y="2" width="124" height="124" rx="28" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+  <text x="64" y="79" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="400" letter-spacing="-1.5" fill="#F4F6FB">T<tspan fill="#38BDF8">.</tspan><tspan font-style="italic" fill="#DCE4F5">Mp</tspan></text>
+</svg>

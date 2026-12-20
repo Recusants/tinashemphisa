@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F1A"/>
+      <stop offset="55%" stop-color="#112E25"/>
+      <stop offset="100%" stop-color="#193A2E"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="76%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#34D399" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pot" x1="0" y1="310" x2="0" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97745"/>
+      <stop offset="100%" stop-color="#9A4522"/>
+    </linearGradient>
+    <linearGradient id="leaf1" x1="250" y1="110" x2="430" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="leaf2" x1="560" y1="130" x2="390" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A7F3D0"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#sun)"/>
+  <!-- Greenhouse architectural grid -->
+  <g stroke="#A7F3D0" stroke-opacity="0.08" stroke-width="1">
+    <line x1="160" y1="0" x2="160" y2="500"/>
+    <line x1="320" y1="0" x2="320" y2="500"/>
+    <line x1="480" y1="0" x2="480" y2="500"/>
+    <line x1="640" y1="0" x2="640" y2="500"/>
+    <line x1="0" y1="125" x2="800" y2="125"/>
+    <line x1="0" y1="250" x2="800" y2="250"/>
+    <line x1="0" y1="375" x2="800" y2="375"/>
+  </g>
+  <!-- Sun rays -->
+  <circle cx="610" cy="110" r="68" fill="#A7F3D0" fill-opacity="0.08"/>
+  <circle cx="610" cy="110" r="34" fill="#A7F3D0" fill-opacity="0.16"/>
+  <!-- Botanical stems & sculpted leaves -->
+  <path d="M400 325 C395 250, 360 190, 290 135" stroke="#6EE7B7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M400 325 C405 245, 455 180, 525 130" stroke="#A7F3D0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M400 325 C400 225, 405 155, 412 88" stroke="#34D399" stroke-width="4" stroke-linecap="round"/>
+  <path d="M290 135 C225 160, 225 235, 315 248 C350 210, 345 162, 290 135 Z" fill="url(#leaf1)" fill-opacity="0.9"/>
+  <path d="M525 130 C590 165, 575 245, 485 252 C455 215, 468 160, 525 130 Z" fill="url(#leaf2)" fill-opacity="0.9"/>
+  <path d="M412 88 C365 132, 368 196, 406 226 C446 196, 452 135, 412 88 Z" fill="#34D399" fill-opacity="0.88"/>
+  <!-- Terracotta planter -->
+  <rect x="305" y="315" width="190" height="24" rx="8" fill="#E38B5B"/>
+  <path d="M322 339 L478 339 L454 446 C452 454 445 460 437 460 L363 460 C355 460 348 454 346 446 Z" fill="url(#pot)"/>
+  <ellipse cx="400" cy="462" rx="125" ry="12" fill="#000000" fill-opacity="0.32"/>
+  <text x="42" y="458" fill="#A7F3D0" fill-opacity="0.55" font-family="monospace" font-size="13" letter-spacing="2.5">BOTANICAL · SLOW SYSTEMS</text>
+</svg>
