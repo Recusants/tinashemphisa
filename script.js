@@ -272,24 +272,24 @@
       ]
     },
     'social-league': {
-      category: 'Archive · Local Football',
+      category: 'Archive · Local Sports',
       status: 'Live Online',
       statusClass: 'status-live',
-      title: 'Marondera Social League',
+      title: 'LocalSports',
       role: 'Builder',
-      year: '2023',
+      year: '2023 to Present',
       domain: 'Sports & Community',
       challenge:
-        'Tracking weekend football scores in spreadsheets always ended in friendly (and not-so-friendly) arguments about who was actually top of the table.',
+        'Tracking weekend matches and league tables in spreadsheets always ended in friendly (and not so friendly) arguments about who was actually top of the log.',
       highlights: [
         'Automatically updates fixtures, live scores, goal difference, and league tables the moment a match ends.',
         'Super easy to check from any phone right at the pitch.'
       ],
       impact:
-        'Gave players and fans one official, always-up-to-date scoreboard.',
+        'Gave local teams, players, and fans one official, always up to date scoreboard at localsports.co.zw.',
       tags: ['Live Scores', 'Auto Standings', 'Phone Friendly'],
       links: [
-        { label: 'Check the Live Table ↗', href: 'https://maronderasocialclub.infinityfreeapp.com/?i=1', primary: true }
+        { label: 'Visit localsports.co.zw ↗', href: 'https://localsports.co.zw', primary: true }
       ]
     },
     'open-source': {
