@@ -1275,6 +1275,34 @@ section {
   gap: 0.6rem;
 }
 
+.card-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  color: var(--emerald);
+  background-color: var(--emerald-soft);
+  border: 1px solid rgba(52, 211, 153, 0.25);
+  transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.live-pill:hover {
+  background-color: rgba(52, 211, 153, 0.22);
+  border-color: var(--emerald);
+  transform: translateY(-1px);
+}
+
 /* Glass Archive Panel */
 .archive-header {
   display: flex;
